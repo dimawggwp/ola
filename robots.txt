@@ -1,5 +1,0 @@
-User-agent: *
-Allow: /
-
-# После подключения домена замените адрес ниже
-Sitemap: https://ВАШ-ДОМЕН/sitemap.xml
